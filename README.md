@@ -1,21 +1,39 @@
 # Ícaro Aguiar
 
-Software engineer. I design architecture, interfaces, and operations so complex ideas become reliable software.
+<p>
+  Software engineer building dependable product systems — from domain models and APIs to interfaces people enjoy using.
+</p>
 
-**Portfolio:** [icaroaguiar.dev](https://icaroaguiar.dev)
+<p>
+  <a href="https://icaroaguiar.dev">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/icaro-aguiar/">LinkedIn</a> ·
+  <a href="mailto:icaroaguiar.dev@gmail.com">Email</a>
+</p>
 
-## What I build
+---
 
-- Product systems end-to-end — from domain modeling to shipped interfaces
-- Agent tooling and reusable skills for development workflows
-- Client delivery with clear UX, solid engineering, and maintainable ops
+## Building products with clarity
 
-## Stack
+I work across architecture, product engineering, and operations to turn complex ideas into software that is useful, understandable, and maintainable.
 
-TypeScript · NestJS · Astro · React · Go · Prisma · PostgreSQL
+- Designing end-to-end product systems with thoughtful UX and solid technical foundations
+- Building reusable agent tooling and workflows that make delivery more reliable
+- Shipping client work with clear ownership, pragmatic decisions, and long-term maintainability
 
-## Links
+## Selected work
 
-- [Portfolio](https://icaroaguiar.dev)
-- [LinkedIn](https://www.linkedin.com/in/icaro-aguiar/)
-- [Email](mailto:icaroaguiar.dev@gmail.com)
+| Project | What it is |
+| --- | --- |
+| [icaroaguiar.dev](https://github.com/IcaroAguiar/icaroaguiar.dev) | Personal portfolio and case studies built with Astro |
+| [palpitae](https://github.com/IcaroAguiar/palpitae) | Football prediction product for matches, groups, rankings, and referrals |
+| [agent-skills](https://github.com/IcaroAguiar/agent-skills) | Reusable skills and workflows for development, review, and delivery |
+
+## Technical toolkit
+
+`TypeScript` · `NestJS` · `Astro` · `React` · `Go` · `Prisma` · `PostgreSQL`
+
+---
+
+<p>
+  <em>Open to building thoughtful, production-ready software.</em>
+</p>
