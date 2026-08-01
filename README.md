@@ -1,39 +1,18 @@
 # Ícaro Aguiar
 
-<p>
-  Software engineer building dependable product systems — from domain models and APIs to interfaces people enjoy using.
-</p>
+Software Engineer building reliable product systems — from APIs to polished interfaces.
 
-<p>
-  <a href="https://icaroaguiar.dev">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/icaro-aguiar/">LinkedIn</a> ·
-  <a href="mailto:icaroaguiar.dev@gmail.com">Email</a>
-</p>
-
----
-
-## Building products with clarity
-
-I work across architecture, product engineering, and operations to turn complex ideas into software that is useful, understandable, and maintainable.
-
-- Designing end-to-end product systems with thoughtful UX and solid technical foundations
-- Building reusable agent tooling and workflows that make delivery more reliable
-- Shipping client work with clear ownership, pragmatic decisions, and long-term maintainability
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=111827)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
 ## Selected work
 
-| Project | What it is |
-| --- | --- |
-| [icaroaguiar.dev](https://github.com/IcaroAguiar/icaroaguiar.dev) | Personal portfolio and case studies built with Astro |
-| [palpitae](https://github.com/IcaroAguiar/palpitae) | Football prediction product for matches, groups, rankings, and referrals |
-| [agent-skills](https://github.com/IcaroAguiar/agent-skills) | Reusable skills and workflows for development, review, and delivery |
+- [icaroaguiar.dev](https://github.com/IcaroAguiar/icaroaguiar.dev) — Portfolio and case studies
+- [palpitae](https://github.com/IcaroAguiar/palpitae) — Football prediction product
+- [agent-skills](https://github.com/IcaroAguiar/agent-skills) — Reusable AI-agent workflows
 
-## Technical toolkit
-
-`TypeScript` · `NestJS` · `Astro` · `React` · `Go` · `Prisma` · `PostgreSQL`
-
----
-
-<p>
-  <em>Open to building thoughtful, production-ready software.</em>
-</p>
+[Portfolio](https://icaroaguiar.dev) · [LinkedIn](https://www.linkedin.com/in/icaro-aguiar/) · [Email](mailto:icaroaguiar.dev@gmail.com)
