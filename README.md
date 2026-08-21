@@ -13,6 +13,6 @@ Software Engineer building reliable product systems — from APIs to polished in
 
 - [icaroaguiar.dev](https://github.com/IcaroAguiar/icaroaguiar.dev) — Portfolio and case studies
 - [palpitae](https://github.com/IcaroAguiar/palpitae) — Football prediction product
-- [agent-skills](https://github.com/IcaroAguiar/agent-skills) — Reusable AI-agent workflows
+- [skills](https://github.com/IcaroAguiar/skills) — Reusable AI-agent workflows
 
 [Portfolio](https://icaroaguiar.dev) · [LinkedIn](https://www.linkedin.com/in/icaro-aguiar/) · [Email](mailto:icaroaguiar.dev@gmail.com)
